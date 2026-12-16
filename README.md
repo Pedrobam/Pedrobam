@@ -87,8 +87,8 @@ Experience investigating and solving Android performance issues, including ANRs 
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Your LinkedIn Profile]
-- GitHub: [Your GitHub Profile]
-- Email: [Your Email]
+- LinkedIn: [https://www.linkedin.com/in/pedro-h-freitas/]
+- GitHub: [https://github.com/Pedrobam]
+- Email: [pedromuab@gmail.com]
 
 **Let's build reliable, scalable, and high-quality Android applications together!**
