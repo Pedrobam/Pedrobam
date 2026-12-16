@@ -1,29 +1,145 @@
-### Hi there 👋
+Hi, I'm Pedro Henrique Freitas 👋
 
-- 🔭 I’m currently working as an Android Developer
-- :gem: Enthusiastic about technology, innovation and security.
+Senior Android Engineer | 13+ Years of Experience
 
-<div align="center">
-  <img style="width: 100%" src="https://github-readme-stats.vercel.app/api?username=Pedrobam&show_icons=true&theme=light&include_all_commits=true&count_private=true"/>
-</div>
-### Skills :dart:
- 
- <div>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-</div>
-</br>
+I'm a Senior Android Engineer from Brazil with over 13 years of experience building and maintaining Android applications.
 
-### Contact with me :telephone_receiver:
-<div class="row">
-<a href="https://github.com/Pedrobam">
-<img src="https://raw.githubusercontent.com/joaooab/joaooab.github.io/master/images/github.png" width="50" height="50">
-</a>
-<a href="https://www.linkedin.com/in/pedro-h-freitas/">
-<img src="https://raw.githubusercontent.com/joaooab/joaooab.github.io/master/images/linkedin.png" width="50" height="50">
-</a>
-<a href="https://www.instagram.com/pedrobam1/">
-<img src="https://raw.githubusercontent.com/joaooab/joaooab.github.io/master/images/instagram.png" width="50" height="50">
-</a>
+I specialize in Kotlin, Java, Jetpack Compose, modern Android architecture, and automated testing. Throughout my career, I've worked on different projects, helping teams improve code quality, application performance, and maintainability.
+
+🔭 Working on Android application development and architecture improvements.
+
+🌱 Continuously learning about modern Android technologies and AI-powered development tools.
+
+💼 Open to Senior Android Engineer and Remote opportunities.
+
+📍 Based in Brazil.
+
+💬 Ask me about Android, Kotlin, Java, Jetpack Compose, architecture, testing, and CI/CD.
+
+🛠️ Technical Expertise
+
+Languages
+
+Kotlin
+
+Java
+
+Android Development
+
+Android SDK
+
+Jetpack Compose
+
+Android UI (Views and XML)
+
+Kotlin Coroutines & Flow
+
+RxJava
+
+Jetpack Navigation
+
+Room
+
+Architecture & Engineering
+
+MVVM
+
+MVP
+
+Clean Architecture
+
+SOLID Principles
+
+Repository Pattern
+
+Dependency Injection
+
+Java to Kotlin Migration
+
+Architecture Modernization
+
+Testing & Quality
+
+JUnit
+
+Espresso
+
+Mockito
+
+MockWebServer
+
+Mountebank
+
+UI Testing
+
+Instrumented Testing
+
+Robot Pattern
+
+Test Automation
+
+CI/CD & Tools
+
+Git & GitHub
+
+GitHub Actions
+
+Bitrise
+
+Gradle
+
+Android Studio
+
+Koin
+
+Engineering Practices
+
+Code Reviews
+
+Performance Optimization
+
+Code Quality
+
+Technical Mentoring
+
+Agile Development
+
+AI-assisted Development
+
+🚀 Engineering Highlights
+
+Android Architecture Modernization
+
+Experience modernizing Android applications by migrating Java code to Kotlin, replacing MVP with MVVM, and adopting Coroutines and Flow to improve maintainability and code quality.
+
+Automated Testing
+
+Experience building and maintaining automated testing solutions using JUnit, Espresso, Mockito, MockWebServer, and the Robot Pattern.
+
+CI/CD Improvements
+
+Experience building CI/CD pipelines from scratch using GitHub Actions and maintaining Android delivery pipelines with Bitrise.
+
+Application Performance & Stability
+
+Experience investigating and solving Android performance issues, including ANRs and OutOfMemoryError (OOM), to improve application stability and user experience.
+
+💼 Professional Experience
+
+Netshoes / LuizaLabs — Android development, architecture improvements, Jetpack Compose migration, code reviews, testing, and CI/CD.
+
+Catho — Android development, automated testing infrastructure, Robot Pattern, and GitHub Actions CI/CD.
+
+Máxima Sistemas — Android development, architecture modernization, Kotlin, Coroutines, and technical mentoring.
+
+Supera Tecnologia — Mobile application development, including ride-hailing applications and backend integration.
+
+🤝 Let's Connect
+
+LinkedIn: [https://www.linkedin.com/in/pedro-h-freitas/]
+
+GitHub: [https://github.com/Pedrobam]
+
+Email: [pedromuab@gmail.com]
+
+Let's build reliable, scalable, and high-quality Android applications together!
